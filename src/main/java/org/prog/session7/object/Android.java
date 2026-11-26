@@ -5,6 +5,10 @@ import java.util.Objects;
 public class Android implements IPhone {
     public String color;
     public String model;
+    @Override
+    public String toString() {
+        return "Android [color=" + color + ", model=" + model + "]";
+    }
 
 
     @Override
