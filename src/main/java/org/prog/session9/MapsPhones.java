@@ -18,8 +18,6 @@ public class MapsPhones {
         contacts.put("Jenny", "+789-4321");
         contacts.put("Bob", "+654-3698");
 
-
-
         System.out.println(contacts.get("Bob"));
 
            for(int i = 0; i < contacts.size(); i++) {
