@@ -1,10 +1,13 @@
 package org.prog.session7.object;
 
+import java.util.Map;
 import java.util.Objects;
 
 public class Android implements IPhone {
     public String color;
     public String model;
+    public Map<String, String> contacts;
+
     @Override
     public String toString() {
         return "Android [color=" + color + ", model=" + model + "]";
