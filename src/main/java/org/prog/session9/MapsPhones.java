@@ -2,6 +2,7 @@ package org.prog.session9;
 
 import org.prog.session7.object.Android;
 
+import javax.swing.text.Keymap;
 import java.util.*;
 
 
@@ -20,9 +21,12 @@ public class MapsPhones {
 
         System.out.println(contacts.get("Bob"));
 
-           for(int i = 0; i < contacts.size(); i++) {
+       String key = null;
+        for(int i = 0; i < contacts.size(); i++) {
                  if(contacts.containsValue("+483-2784")) {
+                      contacts.keySet();
 
+                     System.out.println() ;
                  }
 
                System.out.println();
