@@ -6,7 +6,8 @@ import java.util.Objects;
 public class Android implements IPhone {
     public String color;
     public String model;
-    public Map<String, String> contacts;
+    public Map<String, String> searchByNumber;
+    public Map<String,String> searchByName;
 
     @Override
     public String toString() {
