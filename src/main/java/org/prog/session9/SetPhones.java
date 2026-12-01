@@ -26,18 +26,13 @@ public class SetPhones {
         persons.add("Anjela");
         persons.add("Kate");
 
-   Map<String,String> searchByName = new HashMap<>();
-   for(int i=0;i<phones.size();i++){
-       searchByName.put(persons.get(i),phones.get(i));
-
-   }
-   System.out.println(searchByName.get("John"));
-
-   Map<String,String> searchByNumber = new HashMap<>();
-   for(int i=0;i<phones.size();i++){
-       searchByNumber.put(phones.get(i),persons.get(i));
-   }
-        System.out.println(searchByNumber.get("77777"));
+        Android andr = new Android();
+        andr.addContacts(phones, persons);
+        andr.getNameByNumber("77777");
+        System.out.println(andr.getNameByNumber("77777"));
+        andr.getNumberByName("John");
+        System.out.println(andr.getNumberByName("John"));
     }
 
 }
+
