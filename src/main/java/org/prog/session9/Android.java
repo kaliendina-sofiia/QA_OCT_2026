@@ -8,28 +8,36 @@ import java.util.Random;
 public class Android implements IPhone  {
     public String color;
     public String model;
-    public Map<String, String> searchByNumber = new HashMap<>();
-    public Map<String,String> searchByName = new HashMap<>();
-    public List<Android> andr = new ArrayList<>();
+    public List<String> nameList = new ArrayList<>();
+    public List<String> numberList = new ArrayList<>();
 
-    public void addContacts(List<String> persons, List<String> phones) {
-        for(int i=0;i<persons.size();i++){
-            searchByNumber.put(persons.get(i),phones.get(i));
-            searchByName.put(phones.get(i),persons.get(i));}
+    public void addContacts(String name, String number) {
+        nameList.add(name);
+        numberList.add(number);
+    }
+        public String getNameByNumber (String number) {
+        for(int i = 0; i < numberList.size(); i++) {
+           if (numberList.get(i).equals(number)) {
+               return nameList.get(i);}
         }
-        public String getNameByNumber (String number)
-                 {return searchByNumber.get(number);}
-        public String getNumberByName (String name)
-                   {return searchByName.get(name);}
+        return null;
+    }
+        public String getNumberByName (String name) {
+            for (int i = 0; i < nameList.size(); i++) {
+                if (nameList.get(i).equals(name)) {
+                    return numberList.get(i);
 
-
-
-
+                }
+            }
+      return null;
+        }
+//    @Override
+//     public List<String>
     @Override
     public String toString() {
-        return "Android [color=" + color + ", model=" + model + "]";
-    }
+        return "Android [color=" + color+ ", model=" + model + "]" ;
 
+    }
 
     @Override
     public void call() {
