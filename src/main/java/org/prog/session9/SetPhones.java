@@ -4,34 +4,26 @@ import java.util.*;
 
 public class SetPhones {
     public static void main(String[] args) {
-        List<String> phones = new ArrayList<>();
-        phones.add("11111");
-        phones.add("22222");
-        phones.add("33333");
-        phones.add("44444");
-        phones.add("55555");
-        phones.add("66666");
-        phones.add("77777");
-        phones.add("88888");
-        phones.add("99999");
+        Android andr1 = new Android();
+        andr1.addContacts("Anna","11111");
+        andr1.addContacts("John","22222");
+        andr1.addContacts("Julie","33333");
 
-        List<String> persons = new ArrayList<>();
-        persons.add("John");
-        persons.add("Jane");
-        persons.add("Julie");
-        persons.add("Roberto");
-        persons.add("Rafael");
-        persons.add("Antonio");
-        persons.add("Anna");
-        persons.add("Anjela");
-        persons.add("Kate");
+        Android andr2 = new Android();
+        andr2.addContacts("John","44444");
+        andr2.addContacts("Julie","55555");
+        andr2.addContacts("Rafael","74896");
 
-        Android andr = new Android();
-        andr.addContacts(phones, persons);
-        andr.getNameByNumber("77777");
-        System.out.println(andr.getNameByNumber(""));
-        andr.getNumberByName("John");
-        System.out.println(andr.getNumberByName("John"));
+        Android andr3 = new Android();
+        andr3.addContacts("Rafael","88888");
+        andr3.addContacts("Julie","99999");
+        andr3.addContacts("John","45632");
+
+
+        andr2.getNameByNumber("44444");
+       System.out.println(andr2.getNameByNumber("44444"));
+        andr2.getNumberByName("John");
+        System.out.println(andr2.getNumberByName("John"));
     }
 
 }

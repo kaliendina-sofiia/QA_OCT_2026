@@ -8,28 +8,35 @@ import java.util.Random;
 public class Android implements IPhone  {
     public String color;
     public String model;
-    public Map<String, String> searchByNumber = new HashMap<>();
-    public Map<String,String> searchByName = new HashMap<>();
-    public List<Android> andr = new ArrayList<>();
+    public String name;
+    public String number;
 
-    public void addContacts(List<String> persons, List<String> phones) {
-        for(int i=0;i<persons.size();i++){
-            searchByNumber.put(persons.get(i),phones.get(i));
-            searchByName.put(phones.get(i),persons.get(i));}
+    public void addContacts(String name, String number) {
+        this.name = name;
+        this.number = number;
         }
-        public String getNameByNumber (String number)
-                 {return searchByNumber.get(number);}
+        public String getNameByNumber (String number) {
+            if (this.number.equals(number)) {
+                return this.name;
+            }
+                 else {return null;}
+        }
+
+
         public String getNumberByName (String name)
-                   {return searchByName.get(name);}
-
-
+        {
+            if (this.name.equals(name)){
+                   return number;
+        }
+        else{return null;}
+        }
 
 
     @Override
     public String toString() {
         return "Android [color=" + color + ", model=" + model + "]";
-    }
 
+    }
 
     @Override
     public void call() {

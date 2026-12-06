@@ -25,20 +25,8 @@ public class ArrayList1 {
 
 
 
-        List<Android> andr = new ArrayList<>();
-        andr.add(new Android());
-        andr.add(new Android());
-        andr.add(new Android());
-        andr.add(new Android());
-        andr.add(new Android());
-        andr.add(new Android());
-        andr.add(new Android());
-        andr.add(new Android());
-        andr.add(new Android());
-        andr.add(new Android());
-
-
-            Random random = new Random();
+   List<Android> andr = new ArrayList<>();
+   Random random = new Random();
             for (int i = 0; i < 10 ; i++) {
                 andr.add(new Android());
                 andr.get(i).model = models.get(random.nextInt(models.size()));
@@ -46,8 +34,13 @@ public class ArrayList1 {
                 if ((andr.get(i).color == null) || (andr.get(i).model == null)) {
                     throw new MyPhoneExeption(colors, models);
 
-                }System.out.println(andr.get(i));
-            }}}
+                }
+                System.out.println(andr.get(i));
+
+
+            }}
+    }
+
 
 
 //        System.out.println(colors.size());
