@@ -8,8 +8,6 @@ import java.util.Random;
 public class Android implements IPhone  {
     public String color;
     public String model;
-    public List <String> colors;
-    public List <String> models;
     public Map<String, String> searchByNumber = new HashMap<>();
     public Map<String,String> searchByName = new HashMap<>();
     public List<Android> andr = new ArrayList<>();
@@ -26,19 +24,6 @@ public class Android implements IPhone  {
 
 
 
-    public List<Android> addColorAndModel( List<Android> andr, List<String> colors , List<String> models) {
-        Random rand = new Random();
-        for (int i = 0; i < andr.size(); i++) {
-            andr.get(i).model = models.get(rand.nextInt(models.size()));
-            andr.get(i).color = colors.get(rand.nextInt(colors.size()));
-            if ((andr.get(i).color == null) || (andr.get(i).model == null)) {
-                throw new MyPhoneExeption(colors, models);
-            }}
-            return andr;
-        }
-        public List<Android> getColorAndModel(List<Android> andr, List<String> colors, List<String> models) {
-        return addColorAndModel(andr, colors, models);
-        }
 
     @Override
     public String toString() {
@@ -74,6 +59,19 @@ public class Android implements IPhone  {
     }
 
 
+//    public List<Android> addColorAndModel( List<Android> andr, List<String> colors , List<String> models) {
+//        Random rand = new Random();
+//        for (int i = 0; i < andr.size(); i++) {
+//            andr.get(i).model = models.get(rand.nextInt(models.size()));
+//            andr.get(i).color = colors.get(rand.nextInt(colors.size()));
+//            if ((andr.get(i).color == null) || (andr.get(i).model == null)) {
+//                throw new MyPhoneExeption(colors, models);
+//            }}
+//            return andr;
+//        }
+//        public List<Android> getColorAndModel(List<Android> andr, List<String> colors, List<String> models) {
+//        return addColorAndModel(andr, colors, models);
+//        }
 
 
 

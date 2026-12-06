@@ -29,7 +29,7 @@ public class SetPhones {
         Android andr = new Android();
         andr.addContacts(phones, persons);
         andr.getNameByNumber("77777");
-        System.out.println(andr.getNameByNumber("77777"));
+        System.out.println(andr.getNameByNumber(""));
         andr.getNumberByName("John");
         System.out.println(andr.getNumberByName("John"));
     }

@@ -38,23 +38,23 @@ public class ArrayList1 {
         andr.add(new Android());
 
 
-//            Random random = new Random();
-//            for (int i = 0; i < 10 ; i++) {
-//                andr.add(new Android());
-//                andr.get(i).model = models.get(random.nextInt(models.size()));
-//                andr.get(i).color = colors.get(random.nextInt(colors.size()));
-//                if ((andr.get(i).color == null) || (andr.get(i).model == null)) {
-//                    throw new MyPhoneExeption(colors, models);
-//                }
-//            }}}
+            Random random = new Random();
+            for (int i = 0; i < 10 ; i++) {
+                andr.add(new Android());
+                andr.get(i).model = models.get(random.nextInt(models.size()));
+                andr.get(i).color = colors.get(random.nextInt(colors.size()));
+                if ((andr.get(i).color == null) || (andr.get(i).model == null)) {
+                    throw new MyPhoneExeption(colors, models);
+
+                }System.out.println(andr.get(i));
+            }}}
 
 
-        System.out.println(colors.size());
-        System.out.println(models.size());
+//        System.out.println(colors.size());
+//        System.out.println(models.size());
+//
+//        andr.get(0).addColorAndModel(andr,colors, models);
+//        andr.get(3).getColorAndModel(andr,colors, models);
+//       System.out.println(andr.get(1));
 
-        andr.get(0).addColorAndModel(andr,colors, models);
-        andr.get(3).getColorAndModel(andr,colors, models);
-        System.out.println(andr.get(1));
 
-
-    }}
