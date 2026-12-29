@@ -53,21 +53,21 @@ public class HomeWorkSelenium1NewNew {
             processor.add("//*[@id=\"__layout\"]/div/main/div[1]/div/div/div[2]/div[2]/div[3]/div/div[4]/dl[4]/dd");
 
             List<String> Samsung = new ArrayList<>();
-            Samsung.add("//*[@id=\"__layout\"]/div/main/div[1]/div/div/div[2]/div[2]/div[1]/div/div[2]/div[1]/a/div[1]/div/picture/img");
-            Samsung.add("//*[@id=\"__layout\"]/div/main/div[1]/div/div/div[2]/div[2]/div[2]/div/div[2]/div[1]/a/div[1]/div/picture/img");
-            Samsung.add("//*[@id=\"__layout\"]/div/main/div[1]/div/div/div[2]/div[2]/div[3]/div/div[2]/div[1]/a/div[1]/div/picture/img");
-
+            Samsung.add("//*[@id=\"__layout\"]/div/main/div[1]/div/div/div[2]/div[2]/div[1]/div/div[3]/a");
+            Samsung.add("//*[@id=\"__layout\"]/div/main/div[1]/div/div/div[2]/div[2]/div[2]/div/div[3]/a");
+            Samsung.add("//*[@id=\"__layout\"]/div/main/div[1]/div/div/div[2]/div[2]/div[3]/div/div[3]/a");
+            System.out.println(Samsung.size());
             List<String> getCode = new ArrayList<>();
             List<String> getProcessor = new ArrayList<>();
 
-            for (int i = 1; i < processor.size(); i++) {
-                System.out.println("step"+i);
 
-       List<WebElement> findPhones = driver.findElements(By.xpath(Samsung.get(i)));
-          WebElement phone = findPhones.get(i);
+
+            for (int i =0;i < Samsung.size(); i++) {
+       WebElement phone = driver.findElement(By.xpath(Samsung.get(i)));
+       System.out.println("step"+i);
                 Actions action = new Actions(driver);
-               action.moveToElement(phone);
-                action.pause(Duration.ofSeconds(5));
+                         action.moveToElement(phone);
+                         action.pause(Duration.ofSeconds(5));
                 action.perform();
                 WebElement findCode = phone.findElement(By.xpath (code.get(i)));
                 action.moveToElement(findCode);
@@ -90,7 +90,7 @@ public class HomeWorkSelenium1NewNew {
                 System.out.println(getProcessor);
 
 
-
+driver.quit();
 
 
 
